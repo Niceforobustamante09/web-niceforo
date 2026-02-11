@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Dr. Nicéforo Bustamante Paulino</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background-color: #f5f5f5;
+}
+h1, h2 {
+    color: #1a2a4f;
+}
+.section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+.button {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #1a2a4f;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Dr. Nicéforo Bustamante Paulino</h1>
+<p>Docente universitario – Investigador RENACYT (CONCYTEC – Perú)</p>
+
+<div class="section">
+<h2>Perfil Académico</h2>
+<p>Doctor en Ciencias de la Educación por la Universidad Nacional Hermilio Valdizán (2010). Especialista en investigación cualitativa, currículo universitario, didáctica universitaria, acreditación y calidad educativa.</p>
+</div>
+
+<div class="section">
+<h2>Líneas de Investigación</h2>
+<ul>
+<li>Investigación cualitativa</li>
+<li>Educación superior universitaria</li>
+<li>Currículo universitario</li>
+<li>Acreditación y calidad educativa</li>
+<li>Historia Regional</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>Libros Recientes</h2>
+<ul>
+<li><strong>Nación Guanuco, un amanecer Wamaliano</strong> (2025)</li>
+<li><strong>Huánuco profundo</strong> (2025, coautoría)</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>Currículum Vitae</h2>
+<a class="button" href="CV_RENACYT_Niceforo_Bustamante_Paulino.pdf" target="_blank">
+Descargar CV RENACYT (PDF)
+</a>
+</div>
+
+<div class="section">
+<h2>Identificación Científica</h2>
+<p><strong>ORCID:</strong> 0000-0002-8582-269X</p>
+<p><strong>Google Académico:</strong> 
+<a href="https://scholar.google.com/scholar?hl=es&as_sdt=0%2C5&q=Nic%C3%A9foro+Bustamante+Paulino" target="_blank">
+Ver perfil
+</a>
+</p>
+</div>
+
+</body>
+</html>
